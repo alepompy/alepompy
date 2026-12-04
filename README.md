@@ -14,7 +14,8 @@ I follow certificates end to end: product ideas, structuring, issuer auctions, p
 Python - Bloomberg (BQuant, BQL, DLIB) - Excel and VBA - Power Automate - Copilot Studio - Claude Code
 
 ### Currently
-- Building a derivatives pricer in Python, one model at a time
+- Building a derivatives pricer in Python, one model at a time - [quant-lab](https://github.com/alepompy/quant-lab)
+- Charting certificate payoffs from synthetic term sheets - [certificate-payoffs](https://github.com/alepompy/certificate-payoffs)
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/alessio-pompili-690639175/)
