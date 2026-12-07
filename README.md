@@ -1,8 +1,8 @@
 # Hi, I'm Alessio
 
-Structurer of investment certificates at an Italian private bank, based in Milan.
+Structured Notes Product Specialist at an Italian private bank, based in Milan.
 
-I follow certificates end to end: product ideas, structuring, issuer auctions, portfolio analysis and placement. As the bank's AI Ambassador, I build AI and automation tools that make that work faster.
+I work on investment certificates end to end: product ideas, auctions among issuers, placement, monitoring and training for financial advisors. As the bank's AI Ambassador, I build AI and automation tools that make that work faster.
 
 ### What I work on
 - **Structured products** - autocallables, Phoenix, capital protected, worst-of baskets
@@ -18,4 +18,4 @@ Python - Bloomberg (BQuant, BQL, DLIB) - Excel and VBA - Power Automate - Copilo
 - Charting certificate payoffs from synthetic term sheets - [certificate-payoffs](https://github.com/alepompy/certificate-payoffs)
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/alessio-pompili-690639175/)
+[LinkedIn](https://www.linkedin.com/in/pompili-alessio/)
